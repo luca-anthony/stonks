@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stonks</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23000'/><path d='M7 22l6-7 5 4 7-9' stroke='%23fff' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><path d="M5 23l7-8 5 4 10-11" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>stonks</span>
+    </a>
+    <nav class="nav">
+      <a href="#/" data-nav="home">Bots</a>
+      <a href="#/markets" data-nav="markets">Markets</a>
+    </nav>
+    <div class="topbar-right">
+      <div class="search">
+        <input id="search" type="search" placeholder="Search stocks" autocomplete="off" spellcheck="false" />
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <div id="market-pill" class="market-pill"><span class="dot"></span><span>—</span></div>
+    </div>
+  </header>
+  <div id="demo-banner" class="demo-banner" hidden></div>
+  <main id="app" class="app"></main>
+  <footer class="footer">Paper trading by default. Not financial advice. Market data from Alpaca (IEX feed).</footer>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
